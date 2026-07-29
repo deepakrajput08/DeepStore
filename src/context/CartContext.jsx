@@ -3,7 +3,7 @@ import { ToastContainer, toast, Bounce } from "react-toastify";
 
 const CartContext = createContext();
 
-import { initialProducts } from "../data/product";
+import { initialProducts } from "../data/Product";
 
 const CartProvider = (props) => {
   const [cart, setCart] = useState([]);
